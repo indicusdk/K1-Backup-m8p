@@ -1,28 +1,28 @@
 /* ==========================================================
-   "Graphite & Ember" - Mainsail-tema til en ombygget K1
-   Sort kabinet, grafitgraa paneler, orange accent.
+   "Graphite & Ion" - Mainsail-tema til en ombygget K1
+   Sort kabinet, grafitgraa paneler, blaa accent.
    Filer i ~/printer_data/config/.theme/
    ========================================================== */
 
 :root {
-  --k1-black:    #0b0b0c;
-  --k1-panel:    #17181b;
-  --k1-panel-2:  #1f2024;
-  --k1-line:     #2c2e33;
-  --k1-grey:     #8d939b;
-  --k1-text:     #e6e8eb;
-  --k1-orange:   #ff6a13;
-  --k1-orange-2: #ff8a3d;
+  --k1-black:  #0b0b0c;
+  --k1-panel:  #17181b;
+  --k1-panel-2:#1f2024;
+  --k1-line:   #2c2e33;
+  --k1-grey:   #8d939b;
+  --k1-text:   #e6e8eb;
+  --k1-blue:   #1e90ff;
+  --k1-blue-2: #5ee7ff;
 }
 
 /* --- Primaerfarve (overstyrer Vuetify, ogsaa hvis UI-indstillingen er en anden) --- */
 html:root {
-  --v-primary-base: #ff6a13;
-  --v-primary-lighten1: #ff8a3d;
-  --v-primary-darken1: #d9560b;
+  --v-primary-base: #1e90ff;
+  --v-primary-lighten1: #5ee7ff;
+  --v-primary-darken1: #1570d0;
 }
-html .primary { background-color: var(--k1-orange) !important; border-color: var(--k1-orange) !important; }
-html .primary--text { color: var(--k1-orange) !important; caret-color: var(--k1-orange) !important; }
+html .primary { background-color: var(--k1-blue) !important; border-color: var(--k1-blue) !important; }
+html .primary--text { color: var(--k1-blue) !important; caret-color: var(--k1-blue) !important; }
 
 /* --- Baggrund --- */
 #app.theme--dark, .v-application.theme--dark { background-color: var(--k1-black) !important; }
@@ -30,19 +30,19 @@ html .primary--text { color: var(--k1-orange) !important; caret-color: var(--k1-
 /* --- Topbar --- */
 header.topbar {
   background: linear-gradient(180deg, #1c1d20 0%, #121315 100%) !important;
-  border-bottom: 2px solid var(--k1-orange) !important;
-  box-shadow: 0 2px 14px rgba(0,0,0,.6) !important;
+  border-bottom: 2px solid var(--k1-blue) !important;
+  box-shadow: 0 2px 14px rgba(0,0,0,.6), 0 1px 10px rgba(30,144,255,.25) !important;
 }
 header.topbar .v-toolbar__title { font-weight: 600; letter-spacing: .04em; }
 
 /* --- Sidebar --- */
 .v-navigation-drawer { border-right: 1px solid var(--k1-line); }
 .v-navigation-drawer .v-list-item--active {
-  background: linear-gradient(90deg, rgba(255,106,19,.22), rgba(255,106,19,0)) !important;
-  border-left: 3px solid var(--k1-orange);
+  background: linear-gradient(90deg, rgba(30,144,255,.22), rgba(30,144,255,0)) !important;
+  border-left: 3px solid var(--k1-blue);
 }
 .v-navigation-drawer .v-list-item--active .v-icon,
-.v-navigation-drawer .v-list-item--active .v-list-item__title { color: var(--k1-orange-2) !important; }
+.v-navigation-drawer .v-list-item--active .v-list-item__title { color: var(--k1-blue-2) !important; }
 .v-navigation-drawer .v-list-item:hover:not(.v-list-item--active) { background: rgba(255,255,255,.04); }
 
 /* --- Paneler --- */
@@ -56,30 +56,30 @@ header.topbar .v-toolbar__title { font-weight: 600; letter-spacing: .04em; }
 .panel .panel-toolbar {
   background: linear-gradient(180deg, var(--k1-panel-2), var(--k1-panel)) !important;
   border-bottom: 1px solid var(--k1-line);
-  box-shadow: inset 3px 0 0 var(--k1-orange);
+  box-shadow: inset 3px 0 0 var(--k1-blue);
 }
 .panel .panel-toolbar .v-toolbar__title { font-weight: 600; letter-spacing: .03em; }
-.panel .panel-toolbar .v-icon { color: var(--k1-orange) !important; }
+.panel .panel-toolbar .v-icon { color: var(--k1-blue) !important; }
 
 /* --- Knapper --- */
 .v-btn:not(.v-btn--icon):not(.v-btn--text):not(.emergency-button) { border-radius: 6px; }
-.v-btn.primary { color: #111 !important; font-weight: 600; }
+.v-btn.primary { color: #fff !important; font-weight: 600; }
 header.topbar .emergency-button { box-shadow: 0 0 0 1px rgba(255,255,255,.08); }
 
 /* --- Slidere, progress, switches --- */
-.v-slider__thumb, .v-slider__track-fill { background-color: var(--k1-orange) !important; }
-.v-progress-linear__determinate { background: linear-gradient(90deg, var(--k1-orange), var(--k1-orange-2)) !important; }
+.v-slider__thumb, .v-slider__track-fill { background-color: var(--k1-blue) !important; }
+.v-progress-linear__determinate { background: linear-gradient(90deg, var(--k1-blue), var(--k1-blue-2)) !important; }
 .v-input--switch.v-input--is-label-active .v-input--switch__track,
-.v-input--switch.v-input--is-label-active .v-input--switch__thumb { color: var(--k1-orange) !important; }
+.v-input--switch.v-input--is-label-active .v-input--switch__thumb { color: var(--k1-blue) !important; }
 
 /* --- Tabeller --- */
 .v-data-table, .v-data-table > .v-data-table__wrapper > table { background: transparent !important; }
 .v-data-table > .v-data-table__wrapper > table > tbody > tr:hover:not(.v-data-table__expanded__content) {
-  background: rgba(255,106,19,.08) !important;
+  background: rgba(30,144,255,.08) !important;
 }
 
 /* --- Scrollbar --- */
 ::-webkit-scrollbar { width: 9px; height: 9px; }
 ::-webkit-scrollbar-track { background: var(--k1-black); }
 ::-webkit-scrollbar-thumb { background: #33363b; border-radius: 6px; }
-::-webkit-scrollbar-thumb:hover { background: var(--k1-orange); }
+::-webkit-scrollbar-thumb:hover { background: var(--k1-blue); }
