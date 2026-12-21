@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" preserveAspectRatio="xMidYMid slice">
 <defs>
-<radialGradient id="sky" cx=".7" cy=".55" r=".85"><stop offset="0" stop-color="#0b3a8a"/><stop offset=".35" stop-color="#062052"/><stop offset=".75" stop-color="#030b1f"/><stop offset="1" stop-color="#01040c"/></radialGradient>
+<radialGradient id="sky" cx=".57" cy=".55" r=".85"><stop offset="0" stop-color="#0b3a8a"/><stop offset=".35" stop-color="#062052"/><stop offset=".75" stop-color="#030b1f"/><stop offset="1" stop-color="#01040c"/></radialGradient>
 <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#36c8ff" stop-opacity=".55"/><stop offset="1" stop-color="#36c8ff" stop-opacity=".05"/></linearGradient>
 <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ff3ff" stop-opacity=".0"/><stop offset=".6" stop-color="#7ff3ff" stop-opacity=".35"/><stop offset="1" stop-color="#ffffff" stop-opacity=".9"/></linearGradient>
 <linearGradient id="lay" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1e5bff"/><stop offset=".5" stop-color="#8ff6ff"/><stop offset="1" stop-color="#1e5bff"/></linearGradient>
@@ -12,8 +12,9 @@
 </defs>
 <rect width="1920" height="1080" fill="url(#sky)"/>
 <rect width="1920" height="1080" fill="url(#hex)"/>
-<path d="M1340 700L-10100 1080M1340 700L-9580 1080M1340 700L-9060 1080M1340 700L-8540 1080M1340 700L-8020 1080M1340 700L-7500 1080M1340 700L-6980 1080M1340 700L-6460 1080M1340 700L-5940 1080M1340 700L-5420 1080M1340 700L-4900 1080M1340 700L-4380 1080M1340 700L-3860 1080M1340 700L-3340 1080M1340 700L-2820 1080M1340 700L-2300 1080M1340 700L-1780 1080M1340 700L-1260 1080M1340 700L-740 1080M1340 700L-220 1080M1340 700L300 1080M1340 700L820 1080M1340 700L1340 1080M1340 700L1860 1080M1340 700L2380 1080M1340 700L2900 1080M1340 700L3420 1080M1340 700L3940 1080M1340 700L4460 1080M1340 700L4980 1080M1340 700L5500 1080M1340 700L6020 1080M1340 700L6540 1080M1340 700L7060 1080M1340 700L7580 1080M1340 700L8100 1080M1340 700L8620 1080M1340 700L9140 1080M1340 700L9660 1080M1340 700L10180 1080M1340 700L10700 1080M1340 700L11220 1080M1340 700L11740 1080M1340 700L12260 1080M1340 700L12780 1080M0 703L1920 703M0 713L1920 713M0 728L1920 728M0 750L1920 750M0 779L1920 779M0 813L1920 813M0 854L1920 854M0 901L1920 901M0 954L1920 954M0 1014L1920 1014M0 1080L1920 1080" stroke="url(#floor)" stroke-width="1.6" fill="none"/>
-<rect x="0" y="698" width="1920" height="4" fill="#8ff6ff" opacity=".7" filter="url(#gl)"/>
+<g transform="translate(-250 0)">
+<path d="M1340 700L-10100 1080M1340 700L-9580 1080M1340 700L-9060 1080M1340 700L-8540 1080M1340 700L-8020 1080M1340 700L-7500 1080M1340 700L-6980 1080M1340 700L-6460 1080M1340 700L-5940 1080M1340 700L-5420 1080M1340 700L-4900 1080M1340 700L-4380 1080M1340 700L-3860 1080M1340 700L-3340 1080M1340 700L-2820 1080M1340 700L-2300 1080M1340 700L-1780 1080M1340 700L-1260 1080M1340 700L-740 1080M1340 700L-220 1080M1340 700L300 1080M1340 700L820 1080M1340 700L1340 1080M1340 700L1860 1080M1340 700L2380 1080M1340 700L2900 1080M1340 700L3420 1080M1340 700L3940 1080M1340 700L4460 1080M1340 700L4980 1080M1340 700L5500 1080M1340 700L6020 1080M1340 700L6540 1080M1340 700L7060 1080M1340 700L7580 1080M1340 700L8100 1080M1340 700L8620 1080M1340 700L9140 1080M1340 700L9660 1080M1340 700L10180 1080M1340 700L10700 1080M1340 700L11220 1080M1340 700L11740 1080M1340 700L12260 1080M1340 700L12780 1080M-300 703L2200 703M-300 713L2200 713M-300 728L2200 728M-300 750L2200 750M-300 779L2200 779M-300 813L2200 813M-300 854L2200 854M-300 901L2200 901M-300 954L2200 954M-300 1014L2200 1014M-300 1080L2200 1080" stroke="url(#floor)" stroke-width="1.6" fill="none"/>
+<rect x="-300" y="698" width="2500" height="4" fill="#8ff6ff" opacity=".7" filter="url(#gl)"/>
 <ellipse cx="1340" cy="560" rx="420" ry="420" fill="url(#halo)"/>
 <polygon points="1340,170 1626,335 1626,665 1340,830 1054,665 1054,335" fill="none" stroke="#2f9bff" stroke-width="5" opacity=".85" filter="url(#gl)"/>
 <polygon points="1340,210 1591,355 1591,645 1340,790 1089,645 1089,355" fill="none" stroke="#7ff3ff" stroke-width="1.5" opacity=".35"/>
@@ -52,6 +53,7 @@
 <ellipse cx="1340" cy="452.5" rx="40.5" ry="7.3" opacity="1"/>
 </g>
 <ellipse cx="1340" cy="452" rx="12" ry="5" fill="#ffffff" filter="url(#gl)"/>
+</g>
 <g fill="#9ff3ff">
 <circle cx="663" cy="154" r="2" opacity=".51"/><circle cx="148" cy="548" r="1" opacity=".35"/><circle cx="118" cy="519" r="1" opacity=".17"/><circle cx="888" cy="428" r="1" opacity=".28"/>
 <circle cx="1128" cy="434" r="1" opacity=".60"/><circle cx="253" cy="228" r="2.5" opacity=".67"/><circle cx="1181" cy="599" r="2" opacity=".18"/><circle cx="452" cy="47" r="2.5" opacity=".62"/>
